@@ -1,0 +1,22 @@
+{
+  "movies": [],
+  "tickets": [],
+  "sessions": [
+    {
+      "id": "session1",
+      "name": "1-СЕАНС",
+      "time": "15:00 көрсетілімі",
+      "movieId": ""
+    },
+    {
+      "id": "session2",
+      "name": "2-СЕАНС",
+      "time": "19:30 көрсетілімі",
+      "movieId": ""
+    }
+  ],
+  "bookings_map": {
+    "session1": [],
+    "session2": []
+  }
+}
